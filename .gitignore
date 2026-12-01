@@ -1,0 +1,12 @@
+# Secrets, keys, certificates & raw backups
+*.key
+*.pem
+*.p12
+*.pfx
+*.env
+.env.*
+config-*.xml
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
